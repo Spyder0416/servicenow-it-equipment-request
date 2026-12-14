@@ -19,7 +19,7 @@
         <query/>
         <report/>
         <require_confirmation>true</require_confirmation>
-        <roles/>
+        <roles>x_2339384_it_equ_0.fulfiller</roles>
         <route/>
         <screen/>
         <sys_class_name>sys_app_module</sys_class_name>

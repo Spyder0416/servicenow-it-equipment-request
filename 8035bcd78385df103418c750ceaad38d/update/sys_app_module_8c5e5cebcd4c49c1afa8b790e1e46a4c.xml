@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="IT Equipment Request Manager">ab3d7e53af7e48b7b1a90bdbabc768b3</application>
+        <assessment/>
+        <device_type/>
+        <filter table="x_2339384_it_equ_0_eq_request">requested_for=javascript:gs.getUserID()^ORsys_created_by=javascript:gs.getUserName()<item endquery="false" field="requested_for" goto="false" newquery="false" operator="=" or="false" value="javascript:gs.getUserID()"/>
+            <item endquery="false" field="sys_created_by" goto="false" newquery="false" operator="=" or="true" value="javascript:gs.getUserName()"/>
+        </filter>
+        <hint>Requests submitted by or for me</hint>
+        <homepage/>
+        <image/>
+        <karuna_route/>
+        <link_type>FILTER</link_type>
+        <map_page/>
+        <mobile_title/>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_2339384_it_equ_0_eq_request</name>
+        <order>150</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_2339384_it_equ_0.requester</roles>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 09:14:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8c5e5cebcd4c49c1afa8b790e1e46a4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>My Equipment Requests</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="IT Equipment Request Manager" source="x_2339384_it_equ_0">8035bcd78385df103418c750ceaad38d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IT Equipment Request Manager">8035bcd78385df103418c750ceaad38d</sys_scope>
+        <sys_update_name>sys_app_module_8c5e5cebcd4c49c1afa8b790e1e46a4c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 09:14:52</sys_updated_on>
+        <timeline_page/>
+        <title>My Equipment Requests</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+</record_update>
