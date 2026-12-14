@@ -13,6 +13,6 @@
         <sys_update_name>sys_security_acl_role_401c9cc75ffe4fdaab4aafc901d66248</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-12-14 09:14:53</sys_updated_on>
-        <sys_user_role display_value="">4d290a2126b24c748859995da2a2ccfc</sys_user_role>
+        <sys_user_role display_value="x_2339384_it_equ_0.fulfiller" name="x_2339384_it_equ_0.fulfiller">4d290a2126b24c748859995da2a2ccfc</sys_user_role>
     </sys_security_acl_role>
 </record_update>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="5450466bfa1e49f6ad5f0f000df55e2a" label="Equipment Request" name="x_2339384_it_equ_0_eq_request" type="collection">
+        <element default="1" label="Quantity" name="quantity" type="integer"/>
+        <element label="Notes" max_length="4000" name="notes" type="multi_two_lines"/>
+        <element default="javascript:new GlideDateTime().getDisplayValue();" label="Requested date" name="requested_date" type="glide_date_time"/>
+        <element label="Justification" mandatory="true" max_length="4000" name="justification" type="multi_two_lines"/>
+        <element label="Assigned to" name="assigned_to" reference="sys_user" type="reference"/>
+        <element label="Requested for" name="requested_for" reference="sys_user" type="reference"/>
+        <element choice="3" default="requested" label="Status" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Requested" sequence="10" value="requested"/>
+                <element inactive_on_update="false" label="Fulfilled" sequence="50" value="fulfilled"/>
+                <element inactive_on_update="false" label="Pending Approval" sequence="20" value="pending_approval"/>
+                <element inactive_on_update="false" label="Rejected" sequence="40" value="rejected"/>
+                <element inactive_on_update="false" label="Approved" sequence="30" value="approved"/>
+            </choice>
+        </element>
+        <element choice="1" label="Equipment type" name="equipment_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Monitor" sequence="20" value="monitor"/>
+                <element inactive_on_update="false" label="Laptop" sequence="10" value="laptop"/>
+                <element inactive_on_update="false" label="Mouse" sequence="40" value="mouse"/>
+                <element inactive_on_update="false" label="Keyboard" sequence="30" value="keyboard"/>
+                <element inactive_on_update="false" label="Headset" sequence="60" value="headset"/>
+                <element inactive_on_update="false" label="Docking Station" sequence="50" value="dock"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index2">
+            <element name="requested_for"/>
+        </index>
+    </element>
+</database>

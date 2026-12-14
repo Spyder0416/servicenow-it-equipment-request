@@ -6,7 +6,6 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-14 08:41:04</sys_created_on>
-            <sys_id>19314721ba204c0b9fe0bd1cbe389628</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>equipment_type</sys_name>
             <sys_package display_value="IT Equipment Request Manager" source="x_2339384_it_equ_0">8035bcd78385df103418c750ceaad38d</sys_package>
@@ -27,13 +26,12 @@
             <sequence>10</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 08:42:52</sys_created_on>
+            <sys_created_on>2026-12-14 09:14:52</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>3178bfca337943fba7ccf50f65dcab5f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 08:42:52</sys_updated_on>
+            <sys_updated_on>2026-12-14 09:14:52</sys_updated_on>
             <value>laptop</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
@@ -47,13 +45,12 @@
             <sequence>20</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 08:42:52</sys_created_on>
+            <sys_created_on>2026-12-14 09:14:52</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>1afd08ff006d46c39ba829c577359112</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 08:42:52</sys_updated_on>
+            <sys_updated_on>2026-12-14 09:14:52</sys_updated_on>
             <value>monitor</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
@@ -67,13 +64,12 @@
             <sequence>30</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 08:42:52</sys_created_on>
+            <sys_created_on>2026-12-14 09:14:52</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>aa18398b693f416e8a9e5c96b2137199</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 08:42:52</sys_updated_on>
+            <sys_updated_on>2026-12-14 09:14:52</sys_updated_on>
             <value>keyboard</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
@@ -87,13 +83,12 @@
             <sequence>40</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 08:42:52</sys_created_on>
+            <sys_created_on>2026-12-14 09:14:52</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>827a4b2a3f3c43b89ae025131bc44936</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 08:42:52</sys_updated_on>
+            <sys_updated_on>2026-12-14 09:14:52</sys_updated_on>
             <value>mouse</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
@@ -107,13 +102,12 @@
             <sequence>50</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 08:42:52</sys_created_on>
+            <sys_created_on>2026-12-14 09:14:52</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>ed677a4a55d540e783485c66acec24cc</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 08:42:52</sys_updated_on>
+            <sys_updated_on>2026-12-14 09:14:52</sys_updated_on>
             <value>dock</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
@@ -127,13 +121,12 @@
             <sequence>60</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-14 08:42:52</sys_created_on>
+            <sys_created_on>2026-12-14 09:14:52</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>db37faef948e41b2a488021f02e7c002</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-14 08:42:52</sys_updated_on>
+            <sys_updated_on>2026-12-14 09:14:52</sys_updated_on>
             <value>headset</value>
         </sys_choice>
     </sys_choice>
