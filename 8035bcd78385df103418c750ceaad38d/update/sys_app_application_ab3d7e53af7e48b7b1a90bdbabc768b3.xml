@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category/>
+        <description>Allows employees to request IT equipment and enables IT staff to manage approvals and fulfillment.</description>
+        <device_type>browser</device_type>
+        <hint>Request and manage IT equipment</hint>
+        <name/>
+        <order>100</order>
+        <roles>snc_internal</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 09:03:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ab3d7e53af7e48b7b1a90bdbabc768b3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>IT Equipment Request Manager</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="IT Equipment Request Manager" source="x_2339384_it_equ_0">8035bcd78385df103418c750ceaad38d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IT Equipment Request Manager">8035bcd78385df103418c750ceaad38d</sys_scope>
+        <sys_update_name>sys_app_application_ab3d7e53af7e48b7b1a90bdbabc768b3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 09:03:22</sys_updated_on>
+        <title>IT Equipment Request Manager</title>
+        <view_name/>
+    </sys_app_application>
+</record_update>
