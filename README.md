@@ -13,6 +13,24 @@ A custom ServiceNow application designed to streamline employee IT equipment req
 
 ## Project Overview
 
+## Application Source Code
+
+**[Browse the ServiceNow Application Files](https://github.com/Spyder0416/servicenow-it-equipment-request/tree/sn_instances/dev506979)**
+
+The `main` branch contains portfolio documentation, while the `sn_instances/dev506979` branch contains the ServiceNow-generated application files.
+
+### Source Code and Configuration
+
+- [Application Configuration](https://github.com/Spyder0416/servicenow-it-equipment-request/tree/sn_instances/dev506979/8035bcd78385df103418c750ceaad38d)
+- [Table and Dictionary Definitions](https://github.com/Spyder0416/servicenow-it-equipment-request/tree/sn_instances/dev506979/8035bcd78385df103418c750ceaad38d/dictionary)
+- [Application Modules, Roles, ACLs and Forms](https://github.com/Spyder0416/servicenow-it-equipment-request/tree/sn_instances/dev506979/8035bcd78385df103418c750ceaad38d/update)
+
+Application files are maintained through ServiceNow Studio's Git source control integration to preserve configuration integrity and version history.
+
+---
+
+
+
 The IT Equipment Request Manager is a scoped ServiceNow application that provides a centralized system for employees to request workplace technology and for IT teams to manage those requests.
 
 The project simulates a common enterprise IT service management scenario: replacing informal equipment requests made through email or messaging with a structured, trackable process.
